@@ -24,6 +24,7 @@ public class RemoveDuplicateSortedArray {
                 res++;
             }
         }
+
         return res;
     }
 }
